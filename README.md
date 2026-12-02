@@ -18,17 +18,27 @@ This repository contains only the material of the study
 Python ≥ 3.10 with `numpy` and `matplotlib`:
 ```
 cd analysis
-python3 verify.py     # reproduces Table 9 and Table C1 (checks the port against baselines.mjs)
+python3 verify.py     # reproduces Table 9 and the earlier 100-seed budget experiment (checks the port against baselines.mjs)
 python3 check_mut.py  # reproduces the first-round mutation scores; checks the fast kill counter
 python3 run_all.py    # all strategies x budgets x reset rules, triage of the 105 undefined pairs
 python3 curves.py     # budget curves (Fig. 7) and complete-suite lengths
-python3 fidelity.py   # ordering properties, abstraction vs hop-explicit refinement (Table F2)
+python3 fidelity.py   # ordering properties, abstraction vs hop-explicit refinement (Table B2)
+python3 exact_counts.py # exact event counts for a complete kill, per-seed bisection (Table 11)
 python3 figures.py    # figures/Fig3, Fig5, Fig6, Fig7
 ```
-Seeds: 1000–1029 (main configuration, curves, mutants); 1000–1099 (Table C1).
+Seeds: 1000–1029 (main configuration, curves, mutants, Table 11); 1000–1099 (earlier budget sensitivity experiment).
 
 ## Implementation-level evidence
-`replication/evidence/` holds the retained Chutney run directories for Tor 0.4.6.10 and 0.4.9.14
+`replication/evidence/rerun_202612_bundle.tgz` holds the repeated paired runs (Dec 2026) on Tor 0.4.6.10 and 0.4.9.14 that
+the paper reports, with the corrected harness `run_replay_fixed.sh` and the first-series harness `run_replay_orig.sh`.
+Defect fixed: Chutney's torrc sets RunAsDaemon 1, so the first harness stopped only the parent process and the instrumented
+client of an experimental run could still be running when the next benign run started (one marker and one invariant in the
+first-series benign run on 0.4.9.14, seed 2718). The corrected harness stops the previous client before the log snapshots,
+runs the client in the foreground, stops it via its PID file, and refuses a benign run while a Tor process carries
+TOR_FSM_ATTACK_REPLAY (`guard.log`). Repeated runs: benign 0/0/0 on both releases; experimental 58/59/56 (0.4.6.10) and
+734/703/703 (0.4.9.14) invariant occurrences for seeds 42/137/2718.
+
+The other bundles in `replication/evidence/` hold the first-series Chutney run directories for Tor 0.4.6.10 and 0.4.9.14
 (benign/experimental, per-node `relay_counts.csv`, `metrics.csv`, `RESULTS.md`, `tor_version.txt`).
 Directory names contain "replay" from an earlier wording; the check is a duplicated-EXTEND2 misbehaving-client check.
 Larger raw Shadow/Chutney logs of earlier development stages are attached to the release `replication-data-v1`;

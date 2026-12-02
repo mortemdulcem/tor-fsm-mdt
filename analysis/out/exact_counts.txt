@@ -1,0 +1,6 @@
+method | complete suite (events) | all 220 wrong-target killed | all 1295 killed
+MDT (B3, ablation) | 517-534 | not reached | not reached
+MDT+SV (B4, proposed) | 574 | 151-164 | 574
+UIO method | 743 | 601-743 | 731-743
+Wp-method | 1822 | 1661-1822 | 1661-1822
+W-method | 2510 | 1900-2510 | 1900-2510

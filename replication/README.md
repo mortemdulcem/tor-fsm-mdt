@@ -11,7 +11,8 @@ Code, scripts and run evidence for the implementation-level experiments reported
 
 - `evidence/run_evidence.tgz` — archived per-run outputs (replay rebuild, Chutney replay incl. managed, missing-guard net_correct/net_faulty).
 
-- `evidence/replay_evidence_bundle.tgz`, `evidence/replay49_evidence_bundle.tgz` — paired benign/experimental runs on Tor 0.4.6.10 and 0.4.9.14 (Section 5.3, Table 8).
+- `evidence/rerun_202612_bundle.tgz` — repeated paired benign/experimental runs on Tor 0.4.6.10 and 0.4.9.14 with the corrected harness (Section 5.3, Table 8; reported in the paper).
+- `evidence/replay_evidence_bundle.tgz`, `evidence/replay49_evidence_bundle.tgz` — first-series paired benign/experimental runs on Tor 0.4.6.10 and 0.4.9.14 (superseded by the repeated runs).
 - `evidence/h216_evidence_bundle.tgz` — correct vs missing-guard builds of 0.4.6.10.
 
 Note (revision 2): the AFLNet adapter (`aflnet/tor_phase_server.c`) returns the message position as response code; it keeps no Tor state. The state machine in `aflnet_ipsm.dot` therefore reflects the adapter's message counter, not Tor (see Section 5.6 of the paper).
