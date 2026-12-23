@@ -2,7 +2,29 @@
 
 This repository contains only the material of the study
 *"Model-Driven Conformance Testing of Security-Relevant Circuit-Establishment Behavior in Tor: An FSM-Based Case Study"*
-(N. Denli Bayır, N. Yılmaz). Release `v2.0` corresponds to the second-round revision; the same content is deposited on Zenodo.
+(N. Denli Bayır, N. Yılmaz, B. Berkcan), published in *Applied Sciences* **2026**, *16*(24), 12530,
+https://doi.org/10.3390/app162412530. The frozen replication package (v2.1, matching the published paper) is deposited on
+Zenodo: https://doi.org/10.5281/zenodo.24746620.
+
+## How to cite
+If you use this material, please cite the paper:
+
+> Denli Bayır, N.; Yılmaz, N.; Berkcan, B. Model-Driven Conformance Testing of Security-Relevant Circuit-Establishment
+> Behavior in Tor: An FSM-Based Case Study. *Appl. Sci.* **2026**, *16*, 12530. https://doi.org/10.3390/app162412530
+
+```bibtex
+@article{DenliBayir2026TorFSM,
+  author  = {Denli Bay{\i}r, Nurcan and Y{\i}lmaz, Nebi and Berkcan, Bekir},
+  title   = {Model-Driven Conformance Testing of Security-Relevant Circuit-Establishment Behavior in Tor: An FSM-Based Case Study},
+  journal = {Applied Sciences},
+  year    = {2026},
+  volume  = {16},
+  number  = {24},
+  pages   = {12530},
+  doi     = {10.3390/app162412530}
+}
+```
+and, for the code and data, the replication package: https://doi.org/10.5281/zenodo.24746620.
 
 | Path | Content |
 |---|---|

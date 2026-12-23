@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper below."
+title: "Replication package: Model-Driven Conformance Testing of Security-Relevant Circuit-Establishment Behavior in Tor"
+version: "2.1"
+doi: 10.5281/zenodo.24746620
+repository-code: "https://github.com/mortemdulcem/tor-fsm-mdt"
+authors:
+  - family-names: "Denli Bayır"
+    given-names: "Nurcan"
+    orcid: "https://orcid.org/0009-0004-2874-4594"
+  - family-names: "Yılmaz"
+    given-names: "Nebi"
+    orcid: "https://orcid.org/0000-0002-0591-4667"
+  - family-names: "Berkcan"
+    given-names: "Bekir"
+preferred-citation:
+  type: article
+  title: "Model-Driven Conformance Testing of Security-Relevant Circuit-Establishment Behavior in Tor: An FSM-Based Case Study"
+  authors:
+    - family-names: "Denli Bayır"
+      given-names: "Nurcan"
+    - family-names: "Yılmaz"
+      given-names: "Nebi"
+    - family-names: "Berkcan"
+      given-names: "Bekir"
+  journal: "Applied Sciences"
+  year: 2026
+  volume: 16
+  issue: 24
+  start: 12530
+  doi: 10.3390/app162412530
